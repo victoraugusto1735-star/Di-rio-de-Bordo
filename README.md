@@ -48,17 +48,6 @@ service-worker.js
 
 ---
 
-## Objetivo
-
-Esse projeto foi feito para praticar:
-
-- JavaScript básico
-- Manipulação de elementos na página
-- Salvamento de dados no navegador
-- Conceitos básicos de PWA
-
----
-
 ## Autor
 
 Feito por Vitinho
