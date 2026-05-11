@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário de Bordo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="container">
+        <h1>Diário de Bordo</h1>
+        <p>Bem-vindo ao seu diário de bordo!</p>
+
+        <button id="installBtn" style="display: none;">
+            Instalar Aplicativo
+        </button>
+
+        <input type="text" id="titulo" placeholder="titulo">
+        <textarea id="descricao" placeholder="descricao"></textarea>
+
+        <input type="date" id="data">
+
+        <button id="addBtn">
+            Adicionar
+        </button>
+
+        <ul id="listaEntradas"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
