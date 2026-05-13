@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Diário de Bordo</title>
+
     <link rel="stylesheet" href="style.css">
     <link rel="manifest" href="manifest.json">
 </head>
@@ -16,10 +17,24 @@
             Instalar Aplicativo
         </button>
 
-        <input type="text" id="titulo" placeholder="titulo">
-        <textarea id="descricao" placeholder="descricao"></textarea>
+        <label for="title">Título</label>
+        <input
+            type="text"
+            id="titulo"
+            placeholder="Digite o título "
+        >
 
-        <input type="date" id="data">
+        <label for="descricao">Descrição</label>
+        <textarea
+            id="descricao"
+            placeholder="Digite a descrição"
+        ></textarea>
+
+        <label for="data">Data</label>
+        <input
+            type="date"
+            id="data"
+        >
 
         <button id="addBtn">
             Adicionar
@@ -28,6 +43,6 @@
         <ul id="listaEntradas"></ul>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>

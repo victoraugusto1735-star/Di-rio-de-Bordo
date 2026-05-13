@@ -30,7 +30,7 @@ Ele também funciona como um **PWA**, podendo ser instalado no celular e funcion
 
 ## Como funciona
 
-- O usuário escreve uma tarefa/entrada
+- O usuário escreve uma entrada
 - Clica em adicionar
 - Os dados ficam salvos no navegador
 - Mesmo fechando o site, os dados continuam lá
@@ -39,12 +39,46 @@ Ele também funciona como um **PWA**, podendo ser instalado no celular e funcion
 ---
 
 ## Estrutura do projeto
-index.html
-style.css
-script.js
-manifest.json
-service-worker.js
-/icons
+
+index.html  
+style.css  
+script.js  
+manifest.json  
+service-worker.js  
+/icons  
+
+---
+
+# Otimização de Performance
+
+Para essa atividade foi utilizado o Lighthouse do Chrome DevTools para analisar o desempenho da aplicação.
+
+## Resultado inicial
+
+- Performance: 89
+- Accessibility: 77
+- Best Practices: 100
+- SEO: 90
+
+## Problemas encontrados
+
+- JavaScript bloqueando o carregamento
+- Falta de labels nos inputs
+- Problema no carregamento dos ícones do manifest
+
+## Melhorias aplicadas
+
+- Adicionado `defer` no script
+- Adição de labels nos inputs
+- Correção dos ícones
+- Pequenas melhorias no carregamento
+
+## Resultado final
+
+- Performance: 100
+- Accessibility: 97
+- Best Practices: 100
+- SEO: 90
 
 ---
 
